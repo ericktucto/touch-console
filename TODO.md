@@ -134,9 +134,11 @@ la configuración y sirva la aplicación en desarrollo, sin configurar nada más
 - [x] 5. `about`, `config:show` y `config:check`.
 - [x] 6. `serve`.
 - [x] 7. README y revisión.
-- [ ] 8. Subir `main` a GitHub.
-- [ ] 9. Enviar el paquete a Packagist y activar su actualización automática (lo hace el autor).
-- [ ] 10. Publicar `v0.1.0`.
+- [x] 8. Subir `main` a GitHub.
+- [x] 9. Enviar el paquete a Packagist y activar su actualización automática (lo hace el autor).
+- [x] 10. Publicar `v0.1.0`.
+
+Publicada en Packagist como `v0.1.0`.
 
 ## Más adelante
 
