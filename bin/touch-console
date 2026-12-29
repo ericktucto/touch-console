@@ -1,0 +1,23 @@
+#!/usr/bin/env php
+<?php
+
+declare(strict_types=1);
+
+use Touch\Console\ApplicationLoader;
+use Touch\Console\Console;
+use Touch\Console\Filesystem\ProjectRoot;
+
+// PHP warnings must not end up in what a script captures, as in url=$(vendor/bin/touch-console route:url home)
+ini_set('display_errors', 'stderr');
+
+// Composer's proxy in vendor/bin sets the global; without it, this file runs from the repository itself.
+$autoload = $GLOBALS['_composer_autoload_path'] ?? dirname(__DIR__) . '/vendor/autoload.php';
+if (!is_file($autoload)) {
+    fwrite(STDERR, "Composer's autoload was not found: {$autoload}\nRun composer install first.\n");
+    exit(1);
+}
+require $autoload;
+
+$root = ProjectRoot::find($autoload, $_SERVER['SCRIPT_FILENAME'], (string) getcwd());
+
+exit((new Console(new ApplicationLoader($root)))->run());
