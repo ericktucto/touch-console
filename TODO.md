@@ -144,5 +144,5 @@ Publicada en Packagist como `v0.1.0`.
 
 - [ ] Más comandos, que esperan a hablarlo con el autor: `down`/`up` (modo mantenimiento, que necesita esa tarea en
       Touch), generadores `make:*`, `shell` (con PsySH) y `clockwork:clean`.
-- [ ] Un punto de extensión para que otros paquetes (`touch-migrations`, `touch-auth`) y la aplicación registren
+- [ ] Un punto de extensión para que otros paquetes (`touch-eloquent`, `touch-auth`) y la aplicación registren
       comandos. Espera a esos paquetes.
